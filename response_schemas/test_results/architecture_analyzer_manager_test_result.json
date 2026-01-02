@@ -1,0 +1,49 @@
+{
+  "agent_name": "Architecture Analyzer Manager",
+  "agent_id": "6957ac9bc2dad05ba69abc57",
+  "test_message": "I need to build a customer support chatbot that answers questions from our knowledge base and integrates with Zendesk to create tickets",
+  "expected_purpose": "manager",
+  "timestamp": "2026-01-02T11:33:12.511641",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "architecture_breakdown": {
+        "total_agents": 2,
+        "agent_types": [
+          "customer_support_chatbot_agent",
+          "zendesk_integration_agent"
+        ],
+        "complexity_factors": [
+          "Knowledge base search and retrieval",
+          "External tool API integration",
+          "Ticket creation workflow"
+        ]
+      },
+      "component_analysis": {
+        "knowledge_bases": 1,
+        "tools_integrated": 1,
+        "rai_features": 0,
+        "memory_requirements": "Standard session memory to track user conversations and ticket context. No advanced long-term or cross-session memory required."
+      },
+      "interaction_volumes": {
+        "expected_requests_per_day": 400,
+        "sub_agent_calls": 600
+      },
+      "credit_cost_breakdown": {
+        "architecture_design_credits": 60,
+        "knowledge_base_credits": 80,
+        "tool_integration_credits": 40,
+        "computation_credits": 120,
+        "total_credits": 300
+      },
+      "summary": "The architecture consists of two agents: a primary customer support chatbot agent with knowledge base retrieval and a Zendesk integration agent for ticket creation. One knowledge base is integrated, and a single external tool (Zendesk) is connected. Estimated daily volume is 400 requests, with additional sub-agent calls for ticketing operations. The total estimated credit cost for this setup is 300 credits."
+    },
+    "metadata": {
+      "agent_name": "Architecture Analyzer Manager",
+      "timestamp": "2024-06-10T20:09:33Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"architecture_breakdown\": {\n      \"total_agents\": 2,\n      \"agent_types\": [\"customer_support_chatbot_agent\", \"zendesk_integration_agent\"],\n      \"complexity_factors\": [\n        \"Knowledge base search and retrieval\",\n        \"External tool API integration\",\n        \"Ticket creation workflow\"\n      ]\n    },\n    \"component_analysis\": {\n      \"knowledge_bases\": 1,\n      \"tools_integrated\": 1,\n      \"rai_features\": 0,\n      \"memory_requirements\": \"Standard session memory to track user conversations and ticket context. No advanced long-term or cross-session memory required.\"\n    },\n    \"interaction_volumes\": {\n      \"expected_requests_per_day\": 400,\n      \"sub_agent_calls\": 600\n    },\n    \"credit_cost_breakdown\": {\n      \"architecture_design_credits\": 60,\n      \"knowledge_base_credits\": 80,\n      \"tool_integration_credits\": 40,\n      \"computation_credits\": 120,\n      \"total_credits\": 300\n    },\n    \"summary\": \"The architecture consists of two agents: a primary customer support chatbot agent with knowledge base retrieval and a Zendesk integration agent for ticket creation. One knowledge base is integrated, and a single external tool (Zendesk) is connected. Estimated daily volume is 400 requests, with additional sub-agent calls for ticketing operations. The total estimated credit cost for this setup is 300 credits.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Architecture Analyzer Manager\",\n    \"timestamp\": \"2024-06-10T20:09:33Z\"\n  }\n}"
+}

@@ -1,0 +1,47 @@
+{
+  "agent_name": "Architecture Designer Agent",
+  "agent_id": "6957acb06363be71980ecdb0",
+  "test_message": "I need to build a customer support chatbot that answers questions from our knowledge base and integrates with Zendesk to create tickets",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-02T11:33:16.895890",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "architecture": {
+        "pattern": "single",
+        "agent_count": 1,
+        "agent_types": [
+          "customer_support_chatbot"
+        ]
+      },
+      "components": {
+        "knowledge_base": true,
+        "kb_size_gb": 2,
+        "tools": [
+          "zendesk_api"
+        ],
+        "rai": true,
+        "memory": true
+      },
+      "volumes": {
+        "sessions_per_month": 1500,
+        "interactions_per_session": 8,
+        "avg_tokens_per_interaction": 90,
+        "peak_concurrent_sessions": 20
+      },
+      "complexity_factors": [
+        "Multi-turn conversations",
+        "External data dependencies (Zendesk)",
+        "Real-time KB retrieval"
+      ],
+      "reasoning": "A single agent pattern is optimal as the chatbot handles both answering customer queries from the knowledge base and creating Zendesk tickets. The tasks are closely related and do not require coordination among specialized agents. RAI is included to ensure context injection for answers, memory is needed for conversational state, and the Zendesk API integration enables ticket creation. Expected interaction volumes are moderate for a standard customer support chatbot."
+    },
+    "metadata": {
+      "agent_name": "Architecture Designer Agent",
+      "timestamp": "2024-06-23T13:35:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"architecture\": {\n      \"pattern\": \"single\",\n      \"agent_count\": 1,\n      \"agent_types\": [\"customer_support_chatbot\"]\n    },\n    \"components\": {\n      \"knowledge_base\": true,\n      \"kb_size_gb\": 2,\n      \"tools\": [\"zendesk_api\"],\n      \"rai\": true,\n      \"memory\": true\n    },\n    \"volumes\": {\n      \"sessions_per_month\": 1500,\n      \"interactions_per_session\": 8,\n      \"avg_tokens_per_interaction\": 90,\n      \"peak_concurrent_sessions\": 20\n    },\n    \"complexity_factors\": [\n      \"Multi-turn conversations\",\n      \"External data dependencies (Zendesk)\",\n      \"Real-time KB retrieval\"\n    ],\n    \"reasoning\": \"A single agent pattern is optimal as the chatbot handles both answering customer queries from the knowledge base and creating Zendesk tickets. The tasks are closely related and do not require coordination among specialized agents. RAI is included to ensure context injection for answers, memory is needed for conversational state, and the Zendesk API integration enables ticket creation. Expected interaction volumes are moderate for a standard customer support chatbot.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Architecture Designer Agent\",\n    \"timestamp\": \"2024-06-23T13:35:00Z\"\n  }\n}"
+}

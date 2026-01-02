@@ -1,0 +1,118 @@
+{
+  "agent_name": "Architecture Designer Agent",
+  "agent_id": "6957acb06363be71980ecdb0",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes problem statements and designs optimal agent architectures with component breakdown and volume estimation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "architecture": {
+        "pattern": "string",
+        "agent_count": "number",
+        "agent_types": [
+          "string"
+        ]
+      },
+      "components": {
+        "knowledge_base": "boolean",
+        "kb_size_gb": "number",
+        "tools": [
+          "string"
+        ],
+        "rai": "boolean",
+        "memory": "boolean"
+      },
+      "volumes": {
+        "sessions_per_month": "number",
+        "interactions_per_session": "number",
+        "avg_tokens_per_interaction": "number",
+        "peak_concurrent_sessions": "number"
+      },
+      "complexity_factors": [
+        "string"
+      ],
+      "reasoning": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "architecture": {
+        "pattern": "single",
+        "agent_count": 1,
+        "agent_types": [
+          "customer_support_chatbot"
+        ]
+      },
+      "components": {
+        "knowledge_base": true,
+        "kb_size_gb": 2,
+        "tools": [
+          "zendesk_api"
+        ],
+        "rai": true,
+        "memory": true
+      },
+      "volumes": {
+        "sessions_per_month": 1500,
+        "interactions_per_session": 8,
+        "avg_tokens_per_interaction": 90,
+        "peak_concurrent_sessions": 20
+      },
+      "complexity_factors": [
+        "Multi-turn conversations",
+        "External data dependencies (Zendesk)",
+        "Real-time KB retrieval"
+      ],
+      "reasoning": "A single agent pattern is optimal as the chatbot handles both answering customer queries from the knowledge base and creating Zendesk tickets. The tasks are closely related and do not require coordination among specialized agents. RAI is included to ensure context injection for answers, memory is needed for conversational state, and the Zendesk API integration enables ticket creation. Expected interaction volumes are moderate for a standard customer support chatbot."
+    },
+    "metadata": {
+      "agent_name": "Architecture Designer Agent",
+      "timestamp": "2024-06-23T13:35:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "architecture": {
+        "pattern": "single",
+        "agent_count": 1,
+        "agent_types": [
+          "customer_support_chatbot"
+        ]
+      },
+      "components": {
+        "knowledge_base": true,
+        "kb_size_gb": 2,
+        "tools": [
+          "zendesk_api"
+        ],
+        "rai": true,
+        "memory": true
+      },
+      "volumes": {
+        "sessions_per_month": 1500,
+        "interactions_per_session": 8,
+        "avg_tokens_per_interaction": 90,
+        "peak_concurrent_sessions": 20
+      },
+      "complexity_factors": [
+        "Multi-turn conversations",
+        "External data dependencies (Zendesk)",
+        "Real-time KB retrieval"
+      ],
+      "reasoning": "A single agent pattern is optimal as the chatbot handles both answering customer queries from the knowledge base and creating Zendesk tickets. The tasks are closely related and do not require coordination among specialized agents. RAI is included to ensure context injection for answers, memory is needed for conversational state, and the Zendesk API integration enables ticket creation. Expected interaction volumes are moderate for a standard customer support chatbot."
+    },
+    "metadata": {
+      "agent_name": "Architecture Designer Agent",
+      "timestamp": "2024-06-23T13:35:00Z"
+    }
+  },
+  "test_timestamp": "2026-01-02T11:33:16.896625",
+  "test_passed": true
+}

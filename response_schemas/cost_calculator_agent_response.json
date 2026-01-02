@@ -1,0 +1,231 @@
+{
+  "agent_name": "Cost Calculator Agent",
+  "agent_id": "6957acdfa45696ac999e102f",
+  "agent_purpose": "calculator",
+  "description": "Calculates accurate credit costs based on Lyzr pricing model with itemized breakdown including one-time costs, monthly costs, per-session/interaction metrics, component breakdown, token costs, and scaling analysis",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "one_time_costs": {
+        "kb_creation": "number",
+        "configuration": "number",
+        "total": "number"
+      },
+      "monthly_costs": {
+        "kb_retrieval": "number",
+        "tool_calls": "number",
+        "rai": "number",
+        "memory": "number",
+        "sub_agent_orchestration": "number",
+        "model_tokens": "number",
+        "total": "number"
+      },
+      "cost_metrics": {
+        "cost_per_session": "number",
+        "cost_per_interaction": "number",
+        "monthly_total": "number",
+        "annual_total": "number"
+      },
+      "breakdown_by_component": {
+        "Knowledge Base Retrieval": {
+          "description": "string",
+          "unit_cost": "number",
+          "units_per_month": "number",
+          "monthly_cost": "number"
+        },
+        "Tool/API Calls": {
+          "description": "string",
+          "unit_cost": "number",
+          "units_per_month": "number",
+          "monthly_cost": "number"
+        },
+        "RAI": {
+          "description": "string",
+          "unit_cost": "number",
+          "units_per_month": "number",
+          "monthly_cost": "number"
+        },
+        "Memory/State Management": {
+          "description": "string",
+          "unit_cost": "number",
+          "units_per_month": "number",
+          "monthly_cost": "number"
+        },
+        "Sub-agent Orchestration": {
+          "description": "string",
+          "unit_cost": "number",
+          "units_per_month": "number",
+          "monthly_cost": "number"
+        }
+      },
+      "model_token_breakdown": {
+        "estimated_input_tokens": "number",
+        "estimated_output_tokens": "number",
+        "total_tokens": "number",
+        "input_cost": "number",
+        "output_cost": "number",
+        "total_model_cost": "number"
+      },
+      "scaling_analysis": {
+        "current_estimate": "number",
+        "double_volume_estimate": "number",
+        "half_volume_estimate": "number"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "one_time_costs": {
+        "kb_creation": 2.0,
+        "configuration": 0.0,
+        "total": 2.0
+      },
+      "monthly_costs": {
+        "kb_retrieval": 500.0,
+        "tool_calls": 500.0,
+        "rai": 1000.0,
+        "memory": 100.0,
+        "sub_agent_orchestration": 1000.0,
+        "model_tokens": 9.0,
+        "total": 3109.0
+      },
+      "cost_metrics": {
+        "cost_per_session": 0.6218,
+        "cost_per_interaction": 0.3109,
+        "monthly_total": 3109.0,
+        "annual_total": 37308.0
+      },
+      "breakdown_by_component": {
+        "Knowledge Base Retrieval": {
+          "description": "Retrieval from 1 KB per interaction",
+          "unit_cost": 0.05,
+          "units_per_month": 10000,
+          "monthly_cost": 500.0
+        },
+        "Tool/API Calls": {
+          "description": "Zendesk integration used each interaction",
+          "unit_cost": 0.05,
+          "units_per_month": 10000,
+          "monthly_cost": 500.0
+        },
+        "RAI": {
+          "description": "Retrieval Augmented Interaction per interaction",
+          "unit_cost": 0.1,
+          "units_per_month": 10000,
+          "monthly_cost": 1000.0
+        },
+        "Memory/State Management": {
+          "description": "Memory cost per session",
+          "unit_cost": 0.02,
+          "units_per_month": 5000,
+          "monthly_cost": 100.0
+        },
+        "Sub-agent Orchestration": {
+          "description": "Manager to sub-agent calls per interaction",
+          "unit_cost": 0.05,
+          "units_per_month": 20000,
+          "monthly_cost": 1000.0
+        }
+      },
+      "model_token_breakdown": {
+        "estimated_input_tokens": 5000000,
+        "estimated_output_tokens": 5000000,
+        "total_tokens": 10000000,
+        "input_cost": 1.5,
+        "output_cost": 3.0,
+        "total_model_cost": 4.5
+      },
+      "scaling_analysis": {
+        "current_estimate": 3109.0,
+        "double_volume_estimate": 6218.0,
+        "half_volume_estimate": 1554.5
+      }
+    },
+    "metadata": {
+      "agent_name": "Cost Calculator Agent",
+      "timestamp": "2024-06-08T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "one_time_costs": {
+        "kb_creation": 2.0,
+        "configuration": 0.0,
+        "total": 2.0
+      },
+      "monthly_costs": {
+        "kb_retrieval": 500.0,
+        "tool_calls": 500.0,
+        "rai": 1000.0,
+        "memory": 100.0,
+        "sub_agent_orchestration": 1000.0,
+        "model_tokens": 9.0,
+        "total": 3109.0
+      },
+      "cost_metrics": {
+        "cost_per_session": 0.6218,
+        "cost_per_interaction": 0.3109,
+        "monthly_total": 3109.0,
+        "annual_total": 37308.0
+      },
+      "breakdown_by_component": {
+        "Knowledge Base Retrieval": {
+          "description": "Retrieval from 1 KB per interaction",
+          "unit_cost": 0.05,
+          "units_per_month": 10000,
+          "monthly_cost": 500.0
+        },
+        "Tool/API Calls": {
+          "description": "Zendesk integration used each interaction",
+          "unit_cost": 0.05,
+          "units_per_month": 10000,
+          "monthly_cost": 500.0
+        },
+        "RAI": {
+          "description": "Retrieval Augmented Interaction per interaction",
+          "unit_cost": 0.1,
+          "units_per_month": 10000,
+          "monthly_cost": 1000.0
+        },
+        "Memory/State Management": {
+          "description": "Memory cost per session",
+          "unit_cost": 0.02,
+          "units_per_month": 5000,
+          "monthly_cost": 100.0
+        },
+        "Sub-agent Orchestration": {
+          "description": "Manager to sub-agent calls per interaction",
+          "unit_cost": 0.05,
+          "units_per_month": 20000,
+          "monthly_cost": 1000.0
+        }
+      },
+      "model_token_breakdown": {
+        "estimated_input_tokens": 5000000,
+        "estimated_output_tokens": 5000000,
+        "total_tokens": 10000000,
+        "input_cost": 1.5,
+        "output_cost": 3.0,
+        "total_model_cost": 4.5
+      },
+      "scaling_analysis": {
+        "current_estimate": 3109.0,
+        "double_volume_estimate": 6218.0,
+        "half_volume_estimate": 1554.5
+      }
+    },
+    "metadata": {
+      "agent_name": "Cost Calculator Agent",
+      "timestamp": "2024-06-08T12:00:00Z"
+    }
+  },
+  "test_timestamp": "2026-01-02T11:33:21.006209",
+  "test_passed": true
+}
